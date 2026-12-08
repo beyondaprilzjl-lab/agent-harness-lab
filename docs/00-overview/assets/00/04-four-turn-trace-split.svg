@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <marker id="arrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FAD2E1"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#111115"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+  <rect x="32" y="32" width="1216" height="656" rx="24" fill="#14141B" fill-opacity="0.9" stroke="#FAD2E1" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="76" y="84" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="600" letter-spacing="2">AGENT HARNESS LAB · FIG 04 · 教学示意轨迹</text>
+  <text x="1204" y="84" text-anchor="end" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" opacity="0.85">00 / 2.1 职责拆解</text>
+  <line x1="76" y1="104" x2="1204" y2="104" stroke="#FAD2E1" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="76" y="156" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="32" font-weight="700">Model vs Harness：一次 4 轮修 Bug 任务各自在干什么？</text>
+  <text x="76" y="188" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="16">任务示例：修复 src/parser.ts 空行崩溃问题并确保单测通过（正式实验版将替换为 tasks/T0 真实脱敏轨迹）</text>
+
+  <!-- Swimlane Backgrounds -->
+  <rect x="76" y="252" width="1128" height="148" rx="16" fill="#171B26" stroke="#93C5FD" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="76" y="424" width="1128" height="156" rx="16" fill="#1E1822" stroke="#FAD2E1" stroke-opacity="0.3" stroke-width="1.2"/>
+
+  <!-- Swimlane Left Labels -->
+  <rect x="92" y="276" width="114" height="100" rx="12" fill="#93C5FD"/>
+  <text x="149" y="318" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="17" font-weight="700">Model</text>
+  <text x="149" y="346" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">语义决策</text>
+
+  <rect x="92" y="452" width="114" height="100" rx="12" fill="#FAD2E1"/>
+  <text x="149" y="494" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="16" font-weight="700">Harness</text>
+  <text x="149" y="522" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">工程控制</text>
+
+  <!-- Column Headers (4 turns: x = 232, 476, 720, 964, width = 216) -->
+  <g font-family="'SF Mono', 'PingFang SC', sans-serif" font-size="15" font-weight="700">
+    <rect x="232" y="208" width="216" height="32" rx="16" fill="#232332"/>
+    <text x="340" y="229" text-anchor="middle" fill="#F8F8FA">Turn 1 · 探索定位</text>
+
+    <rect x="476" y="208" width="216" height="32" rx="16" fill="#232332"/>
+    <text x="584" y="229" text-anchor="middle" fill="#F8F8FA">Turn 2 · 日志排错</text>
+
+    <rect x="720" y="208" width="216" height="32" rx="16" fill="#232332"/>
+    <text x="828" y="229" text-anchor="middle" fill="#F8F8FA">Turn 3 · 异常修正</text>
+
+    <rect x="964" y="208" width="216" height="32" rx="16" fill="#232332"/>
+    <text x="1072" y="229" text-anchor="middle" fill="#F8F8FA">Turn 4 · 停止验收</text>
+  </g>
+
+  <!-- Model Cards (y=272, h=108) -->
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif">
+    <rect x="232" y="272" width="216" height="108" rx="12" fill="#1F2638" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="340" y="308" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">判断先读目标文件</text>
+    <text x="340" y="336" text-anchor="middle" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="13">read("src/parser.ts")</text>
+    <text x="340" y="362" text-anchor="middle" fill="#B4B4C2" font-size="13">发出工具调用意图</text>
+
+    <rect x="476" y="272" width="216" height="108" rx="12" fill="#1F2638" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="584" y="310" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">阅读裁剪后报错堆栈</text>
+    <text x="584" y="338" text-anchor="middle" fill="#E4E4EC" font-size="14">推断空行越界根因</text>
+    <text x="584" y="364" text-anchor="middle" fill="#B4B4C2" font-size="13">准备发起代码修改</text>
+
+    <rect x="720" y="272" width="216" height="108" rx="12" fill="#1F2638" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="828" y="310" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">读懂结构化报错</text>
+    <text x="828" y="338" text-anchor="middle" fill="#E4E4EC" font-size="14">重新生成完整修改补丁</text>
+    <text x="828" y="364" text-anchor="middle" fill="#B4B4C2" font-size="13">再触发单测验证</text>
+
+    <rect x="964" y="272" width="216" height="108" rx="12" fill="#1F2638" stroke="#93C5FD" stroke-width="1.5"/>
+    <text x="1072" y="310" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">生成最终文本回复</text>
+    <text x="1072" y="338" text-anchor="middle" fill="#93C5FD" font-size="14">“问题已修复完成。”</text>
+    <text x="1072" y="364" text-anchor="middle" fill="#B4B4C2" font-size="13">请求结束当前回合</text>
+  </g>
+
+  <!-- Harness Cards (y=444, h=116) -->
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif">
+    <rect x="232" y="444" width="216" height="116" rx="12" fill="#2A1F2A" stroke="#FAD2E1" stroke-width="1.5"/>
+    <text x="340" y="478" text-anchor="middle" fill="#FAD2E1" font-size="15" font-weight="700">上下文与协议组装</text>
+    <text x="340" y="506" text-anchor="middle" fill="#E4E4EC" font-size="13">注入 Prompt / Schema / cwd</text>
+    <text x="340" y="532" text-anchor="middle" fill="#B4B4C2" font-size="13">执行工具并捕获异常</text>
+
+    <rect x="476" y="444" width="216" height="116" rx="12" fill="#2A1F2A" stroke="#FAD2E1" stroke-width="1.5"/>
+    <text x="584" y="478" text-anchor="middle" fill="#FAD2E1" font-size="15" font-weight="700">长日志溢出裁剪</text>
+    <text x="584" y="506" text-anchor="middle" fill="#E4E4EC" font-size="13">3500 行日志触发双限截断</text>
+    <text x="584" y="532" text-anchor="middle" fill="#B4B4C2" font-size="13">Pi 2000行/50KB · DSH spill</text>
+
+    <rect x="720" y="444" width="216" height="116" rx="12" fill="#2A1F2A" stroke="#FAD2E1" stroke-width="1.5"/>
+    <text x="828" y="478" text-anchor="middle" fill="#FAD2E1" font-size="15" font-weight="700">参数校验 + 截断防御</text>
+    <text x="828" y="506" text-anchor="middle" fill="#E4E4EC" font-size="13">stopReason=length 拒执行</text>
+    <text x="828" y="532" text-anchor="middle" fill="#B4B4C2" font-size="13">回注报错引导下一轮重发</text>
+
+    <rect x="964" y="444" width="216" height="116" rx="12" fill="#2A1F2A" stroke="#FAD2E1" stroke-width="1.5"/>
+    <text x="1072" y="478" text-anchor="middle" fill="#FAD2E1" font-size="15" font-weight="700">停止判定与验证拦截</text>
+    <text x="1072" y="506" text-anchor="middle" fill="#E4E4EC" font-size="13">防止「假完成」提前退出</text>
+    <text x="1072" y="532" text-anchor="middle" fill="#B4B4C2" font-size="13">守住步数 / Token / 超时预算</text>
+  </g>
+
+  <!-- Vertical Connectors (Model <-> Harness per turn) -->
+  <line x1="340" y1="382" x2="340" y2="438" stroke="#FAD2E1" stroke-width="2" marker-end="url(#arrowPink)"/>
+  <line x1="584" y1="382" x2="584" y2="438" stroke="#FAD2E1" stroke-width="2" marker-end="url(#arrowPink)"/>
+  <line x1="828" y1="382" x2="828" y2="438" stroke="#FAD2E1" stroke-width="2" marker-end="url(#arrowPink)"/>
+  <line x1="1072" y1="382" x2="1072" y2="438" stroke="#FAD2E1" stroke-width="2" marker-end="url(#arrowPink)"/>
+
+  <!-- Horizontal Progression Arrows -->
+  <path d="M 448 502 L 462 502 L 462 326 L 470 326" fill="none" stroke="#93C5FD" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <path d="M 692 502 L 706 502 L 706 326 L 714 326" fill="none" stroke="#93C5FD" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <path d="M 936 502 L 950 502 L 950 326 L 958 326" fill="none" stroke="#93C5FD" stroke-width="2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Footer -->
+  <rect x="76" y="602" width="1128" height="48" rx="14" fill="#1D1D28" stroke="#FAD2E1" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="640" y="632" text-anchor="middle" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="16">✦ 模型只做每轮局部决策；<tspan fill="#FAD2E1" font-weight="700">观测怎么裁剪、出错怎么回注、何时准许结束</tspan>，全由 Harness 拍板</text>
+</svg>

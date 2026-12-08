@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <marker id="arrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FAD2E1"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#111115"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+  <rect x="32" y="32" width="1216" height="656" rx="24" fill="#14141B" fill-opacity="0.9" stroke="#FAD2E1" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="76" y="80" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="600" letter-spacing="2">AGENT HARNESS LAB · FIG 05</text>
+  <text x="1204" y="80" text-anchor="end" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" opacity="0.85">00 / 2.2 六问拆解 × 六个工程层</text>
+  <line x1="76" y1="98" x2="1204" y2="98" stroke="#FAD2E1" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="76" y="144" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="32" font-weight="700">六问拆解法 × 六个工程层（统一解剖坐标系）</text>
+  <text x="76" y="176" fill="#B4B4C2" font-family="'SF Mono', 'PingFang SC', sans-serif" font-size="15">最小闭环：Goal → Observe → Decide → Act → Feedback → Update / Stop</text>
+
+  <!-- Subtle Orbit Ring -->
+  <ellipse cx="640" cy="414" rx="340" ry="158" fill="none" stroke="#FAD2E1" stroke-opacity="0.16" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- Center Hub -->
+  <circle cx="640" cy="414" r="88" fill="#1E1E2C" stroke="#FAD2E1" stroke-width="2.2"/>
+  <circle cx="640" cy="414" r="78" fill="none" stroke="#93C5FD" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="640" y="396" text-anchor="middle" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="700">AGENT LOOP</text>
+  <text x="640" y="424" text-anchor="middle" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="700">六个工程层</text>
+  <text x="640" y="448" text-anchor="middle" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="12">同一闭环的六个位置</text>
+
+  <!-- 01 Top-Left: Goal / Task Layer -->
+  <rect x="224" y="206" width="302" height="106" rx="16" fill="#1A1A24" stroke="#FAD2E1" stroke-width="1.8"/>
+  <rect x="240" y="220" width="34" height="22" rx="11" fill="#FAD2E1"/>
+  <text x="257" y="236" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="12" font-weight="700">01</text>
+  <text x="284" y="237" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="700">Goal / Task Layer</text>
+  <text x="240" y="268" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">问：它的目标是什么？(Goal)</text>
+  <text x="240" y="294" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">Task · todo / plan · 拆分 · 完成条件</text>
+
+  <!-- 02 Top-Right: Perception / Context Layer -->
+  <rect x="754" y="206" width="302" height="106" rx="16" fill="#1A1A24" stroke="#93C5FD" stroke-width="1.8"/>
+  <rect x="770" y="220" width="34" height="22" rx="11" fill="#93C5FD"/>
+  <text x="787" y="236" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="12" font-weight="700">02</text>
+  <text x="814" y="237" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">Perception / Context Layer</text>
+  <text x="770" y="268" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">问：它能看见什么？(Observe)</text>
+  <text x="770" y="294" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">Context Engineering · 检索 · 压缩 · 预算</text>
+
+  <!-- 03 Mid-Right: Decision / Runtime Layer -->
+  <rect x="908" y="361" width="302" height="106" rx="16" fill="#1A1A24" stroke="#FAD2E1" stroke-width="1.8"/>
+  <rect x="924" y="375" width="34" height="22" rx="11" fill="#FAD2E1"/>
+  <text x="941" y="391" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="12" font-weight="700">03</text>
+  <text x="968" y="392" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">Decision / Runtime Layer</text>
+  <text x="924" y="423" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">问：它怎么决定下一步？(Decide)</text>
+  <text x="924" y="449" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">Loop Engineering · 调度 · 恢复 · 停止</text>
+
+  <!-- 04 Bottom-Right: Action / Tool Layer -->
+  <rect x="754" y="516" width="302" height="106" rx="16" fill="#1A1A24" stroke="#93C5FD" stroke-width="1.8"/>
+  <rect x="770" y="530" width="34" height="22" rx="11" fill="#93C5FD"/>
+  <text x="787" y="546" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="12" font-weight="700">04</text>
+  <text x="814" y="547" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="700">Action / Tool Layer</text>
+  <text x="770" y="578" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">问：它能做什么？(Act)</text>
+  <text x="770" y="604" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">Tool Engineering · Shell · MCP · Schema</text>
+
+  <!-- 05 Bottom-Left: Feedback / Verification Layer -->
+  <rect x="224" y="516" width="302" height="106" rx="16" fill="#1A1A24" stroke="#FAD2E1" stroke-width="1.8"/>
+  <rect x="240" y="530" width="34" height="22" rx="11" fill="#FAD2E1"/>
+  <text x="257" y="546" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="12" font-weight="700">05</text>
+  <text x="284" y="547" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="13.5" font-weight="700">Feedback / Verification Layer</text>
+  <text x="240" y="578" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">问：如何知道做得对不对？(Feedback)</text>
+  <text x="240" y="604" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">Tests · Lint · Diff · 失败即下一轮输入</text>
+
+  <!-- 06 Mid-Left: State / Memory / Policy Layer -->
+  <rect x="70" y="361" width="302" height="106" rx="16" fill="#1A1A24" stroke="#93C5FD" stroke-width="1.8"/>
+  <rect x="86" y="375" width="34" height="22" rx="11" fill="#93C5FD"/>
+  <text x="103" y="391" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="12" font-weight="700">06</text>
+  <text x="130" y="392" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="13.5" font-weight="700">State / Memory / Policy Layer</text>
+  <text x="86" y="423" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">问：如何记住并可控？(Update/Stop)</text>
+  <text x="86" y="449" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">规则(硬约束) ≠ 记忆(经验) · 沙箱权限</text>
+
+  <!-- Clockwise Curved Arrows -->
+  <path d="M 532 259 Q 640 236 746 259" fill="none" stroke="#FAD2E1" stroke-width="2.2" marker-end="url(#arrowPink)"/>
+  <path d="M 1056 294 Q 1094 316 1094 353" fill="none" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <path d="M 1094 472 Q 1094 514 1062 536" fill="none" stroke="#FAD2E1" stroke-width="2.2" marker-end="url(#arrowPink)"/>
+  <path d="M 746 569 Q 640 592 534 569" fill="none" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <path d="M 218 536 Q 186 514 186 474" fill="none" stroke="#FAD2E1" stroke-width="2.2" marker-end="url(#arrowPink)"/>
+  <path d="M 186 355 Q 186 316 218 294" fill="none" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Footer Note -->
+  <text x="640" y="662" text-anchor="middle" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">✦ 拆解顺序：先看最小闭环 → 再看 Model + Harness → 再用六问拆六个工程层 → 最后看具体源码细节</text>
+</svg>

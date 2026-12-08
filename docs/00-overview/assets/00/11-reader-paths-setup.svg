@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="#111115"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+  <rect x="32" y="32" width="1216" height="656" rx="24" fill="#14141B" fill-opacity="0.9" stroke="#FAD2E1" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="76" y="84" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="600" letter-spacing="2">AGENT HARNESS LAB · FIG 11</text>
+  <text x="1204" y="84" text-anchor="end" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" opacity="0.85">00 / 3.4 阅读指南与环境</text>
+  <line x1="76" y1="104" x2="1204" y2="104" stroke="#FAD2E1" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="76" y="154" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="34" font-weight="700">不同读者的推荐路线与上手准备</text>
+  <text x="76" y="186" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="16">每章提供「机制理解 → 源码深挖 → 实验实践」三层入口，按背景直达重点</text>
+
+  <!-- 3 Reader Cards (w=360, gap=24, x=76, 460, 844) -->
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif">
+    <!-- Reader 1: Algorithm -->
+    <rect x="76" y="218" width="360" height="240" rx="18" fill="#1A1A24" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="102" y="242" width="154" height="32" rx="16" fill="#93C5FD"/>
+    <text x="179" y="263" text-anchor="middle" fill="#111115" font-size="14" font-weight="700">AI 算法工程师</text>
+    <text x="102" y="308" fill="#F8F8FA" font-size="17" font-weight="700">关注决策行为与训练闭环</text>
+    <text x="102" y="342" fill="#E4E4EC" font-size="14">• 重点看观测分布 / 动作空间 / 反馈质量</text>
+    <text x="102" y="372" fill="#E4E4EC" font-size="14">• 精读 1.5 开源模型（DeepSeek/GLM）适配</text>
+    <text x="102" y="402" fill="#E4E4EC" font-size="14">• 重点研读第二篇消融数据与失败归因</text>
+    <text x="102" y="436" fill="#93C5FD" font-family="'SF Mono', 'PingFang SC', sans-serif" font-size="13">推荐主线：00 → 1.3/1.5 → 2.1–2.3 → 4.2</text>
+
+    <!-- Reader 2: App / Backend Dev -->
+    <rect x="460" y="218" width="360" height="240" rx="18" fill="#1A1A24" stroke="#FAD2E1" stroke-width="2"/>
+    <rect x="486" y="242" width="182" height="32" rx="16" fill="#FAD2E1"/>
+    <text x="577" y="263" text-anchor="middle" fill="#111115" font-size="14" font-weight="700">AI 应用 / 后端工程师</text>
+    <text x="486" y="308" fill="#F8F8FA" font-size="17" font-weight="700">关注架构边界与工程落地</text>
+    <text x="486" y="342" fill="#E4E4EC" font-size="14">• 直达源码证据卡、调用链与接口设计</text>
+    <text x="486" y="372" fill="#E4E4EC" font-size="14">• 重点看 2.0 Cordis 解耦与第三篇 Codex 沙箱</text>
+    <text x="486" y="402" fill="#E4E4EC" font-size="14">• 收藏第四篇生产化清单与选型决策树</text>
+    <text x="486" y="436" fill="#FAD2E1" font-family="'SF Mono', 'PingFang SC', sans-serif" font-size="13">推荐主线：00 → 1.2 → 2.0 → 3.0–3.3 → 4.4</text>
+
+    <!-- Reader 3: 0 -> 1 -->
+    <rect x="844" y="218" width="360" height="240" rx="18" fill="#1A1A24" stroke="#93C5FD" stroke-width="2"/>
+    <rect x="870" y="242" width="182" height="32" rx="16" fill="#93C5FD"/>
+    <text x="961" y="263" text-anchor="middle" fill="#111115" font-size="14" font-weight="700">从 0 到 1 写 Agent 读者</text>
+    <text x="870" y="308" fill="#F8F8FA" font-size="17" font-weight="700">跳过黑盒，手写最小闭环</text>
+    <text x="870" y="342" fill="#E4E4EC" font-size="14">• 先补 1.1 Tool Calling 消息协议前置节</text>
+    <text x="870" y="372" fill="#E4E4EC" font-size="14">• 跟着 1.4 手写 300 行零框架 mini-harness</text>
+    <text x="870" y="402" fill="#E4E4EC" font-size="14">• 顺次体验从 0 到 1 逐步加模块的迭代过程</text>
+    <text x="870" y="436" fill="#93C5FD" font-family="'SF Mono', 'PingFang SC', sans-serif" font-size="13">推荐主线：00 → 1.1–1.5 → 2.1–2.3 → 4.1–4.3</text>
+  </g>
+
+  <!-- Bottom Environment Setup Bar -->
+  <rect x="76" y="486" width="1128" height="164" rx="18" fill="#1A1A24" stroke="#FAD2E1" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="102" y="508" width="146" height="28" rx="14" fill="#FAD2E1"/>
+  <text x="175" y="527" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="700">本地环境速查</text>
+  <text x="266" y="527" fill="#B4B4C2" font-family="'SF Mono', 'Menlo', monospace" font-size="13">github.com/beyondaprilzjl-lab/agent-harness-lab</text>
+
+  <!-- 3 Env Mini Boxes -->
+  <rect x="102" y="552" width="340" height="76" rx="12" fill="#232332"/>
+  <text x="122" y="580" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">01 · Runtime</text>
+  <text x="122" y="608" fill="#E4E4EC" font-family="'PingFang SC', 'SF Mono', sans-serif" font-size="14">Node &gt;= 22.19 + pnpm（本地跑 DSH 需 &gt;= 24.9）</text>
+
+  <rect x="466" y="552" width="340" height="76" rx="12" fill="#232332"/>
+  <text x="486" y="580" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">02 · Model API (.env)</text>
+  <text x="486" y="608" fill="#E4E4EC" font-family="'PingFang SC', 'SF Mono', sans-serif" font-size="14">支持任意 OpenAI 兼容协议 · 主力 DeepSeek / GLM</text>
+
+  <rect x="830" y="552" width="348" height="76" rx="12" fill="#232332"/>
+  <text x="850" y="580" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">03 · Quick Start</text>
+  <text x="850" y="608" fill="#E4E4EC" font-family="'SF Mono', 'Menlo', monospace" font-size="13">cp .env.example .env &amp;&amp; pnpm install</text>
+</svg>

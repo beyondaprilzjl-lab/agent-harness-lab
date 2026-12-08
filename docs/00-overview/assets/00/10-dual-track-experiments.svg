@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <marker id="arrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FAD2E1"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#111115"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+  <rect x="32" y="32" width="1216" height="656" rx="24" fill="#14141B" fill-opacity="0.9" stroke="#FAD2E1" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="76" y="84" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="600" letter-spacing="2">AGENT HARNESS LAB · FIG 10</text>
+  <text x="1204" y="84" text-anchor="end" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" opacity="0.85">00 / 3.3 实验纪律</text>
+  <line x1="76" y1="104" x2="1204" y2="104" stroke="#FAD2E1" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="76" y="156" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="34" font-weight="700">本课程的实验纪律：源码证据 × 双轨对照</text>
+  <text x="76" y="190" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="16">统一 TypeScript 单栈 · 模型中立（首版主力 DeepSeek / GLM 开源模型）· 严格分离产品观察与单变量消融</text>
+
+  <!-- Left Input Stack: Unified Inputs -->
+  <rect x="76" y="232" width="234" height="334" rx="18" fill="#1A1A24" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="193" y="270" text-anchor="middle" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="700">统一受控条件</text>
+  <line x1="98" y1="286" x2="288" y2="286" stroke="#FFFFFF" stroke-opacity="0.1"/>
+
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">
+    <rect x="98" y="304" width="190" height="50" rx="10" fill="#232332"/>
+    <text x="193" y="327" text-anchor="middle" fill="#FAD2E1" font-weight="600">微型诊断任务集</text>
+    <text x="193" y="346" text-anchor="middle" fill="#B4B4C2" font-size="12">每次运行彻底重置工作区</text>
+
+    <rect x="98" y="368" width="190" height="50" rx="10" fill="#232332"/>
+    <text x="193" y="391" text-anchor="middle" fill="#93C5FD" font-weight="600">固定开源模型基线</text>
+    <text x="193" y="410" text-anchor="middle" fill="#B4B4C2" font-size="12">DeepSeek / GLM 低成本复现</text>
+
+    <rect x="98" y="432" width="190" height="50" rx="10" fill="#232332"/>
+    <text x="193" y="455" text-anchor="middle" fill="#FAD2E1" font-weight="600">统一预算与采样</text>
+    <text x="193" y="474" text-anchor="middle" fill="#B4B4C2" font-size="12">步数 · 超时 · 温度锁定</text>
+
+    <rect x="98" y="496" width="190" height="50" rx="10" fill="#232332"/>
+    <text x="193" y="519" text-anchor="middle" fill="#93C5FD" font-weight="600">同任务重复运行</text>
+    <text x="193" y="538" text-anchor="middle" fill="#B4B4C2" font-size="12">报告样本数与波动区间</text>
+  </g>
+
+  <!-- Split Arrows -->
+  <path d="M 314 340 L 368 310" fill="none" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <path d="M 314 456 L 368 486" fill="none" stroke="#FAD2E1" stroke-width="2.2" marker-end="url(#arrowPink)"/>
+
+  <!-- Middle Dual Track -->
+  <!-- Track A: DSH -->
+  <rect x="378" y="232" width="444" height="154" rx="18" fill="#1A1A24" stroke="#93C5FD" stroke-width="2"/>
+  <rect x="402" y="254" width="192" height="28" rx="14" fill="#93C5FD"/>
+  <text x="498" y="273" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="700">轨道 A · DSH 工业级观察</text>
+  <text x="402" y="314" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="700">插件架构剖析 + 粗粒度插件开关/替换</text>
+  <text x="402" y="344" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">看真实复杂工程如何组织模块；依赖难以隔离时明确标注边界</text>
+  <text x="402" y="368" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="12">Tag: dsh-v0.2.2-rc.5 (Cordis Plugin Runtime)</text>
+
+  <!-- Track B: mini-harness -->
+  <rect x="378" y="412" width="444" height="154" rx="18" fill="#1A1A24" stroke="#FAD2E1" stroke-width="2"/>
+  <rect x="402" y="434" width="218" height="28" rx="14" fill="#FAD2E1"/>
+  <text x="511" y="453" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="700">轨道 B · mini-harness 单变量消融</text>
+  <text x="402" y="494" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="700">零框架 TS 基座 · 一次只改一个旋钮</text>
+  <text x="402" y="524" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">彻底排除框架隐性耦合，干净隔离工具 / 压缩 / 验证的真实影响</text>
+  <text x="402" y="548" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="12">Workspace: harness/ + experiments/ (pnpm TS)</text>
+
+  <!-- Merge Arrows -->
+  <path d="M 826 310 L 882 352" fill="none" stroke="#93C5FD" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+  <path d="M 826 486 L 882 444" fill="none" stroke="#FAD2E1" stroke-width="2.2" marker-end="url(#arrowPink)"/>
+
+  <!-- Right Output Panel: External Eval & Evidence -->
+  <rect x="896" y="238" width="314" height="334" rx="18" fill="#FAD2E1" fill-opacity="0.12"/>
+  <rect x="890" y="232" width="314" height="334" rx="18" fill="#1E1E2A" stroke="#FAD2E1" stroke-width="2.2"/>
+  <rect x="916" y="256" width="166" height="30" rx="15" fill="#FAD2E1"/>
+  <text x="999" y="276" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14" font-weight="700">统一外部验收与归档</text>
+
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" fill="#E4E4EC">
+    <text x="916" y="324"><tspan fill="#FAD2E1" font-weight="700">✓</tspan> 确定性外部单测判分</text>
+    <text x="916" y="358"><tspan fill="#93C5FD" font-weight="700">✓</tspan> 耗时 / 输入输出 Token</text>
+    <text x="916" y="392"><tspan fill="#FAD2E1" font-weight="700">✓</tspan> 工具调用次数与停止原因</text>
+    <text x="916" y="426"><tspan fill="#93C5FD" font-weight="700">✓</tspan> 人工介入与假完成率</text>
+    <text x="916" y="460"><tspan fill="#FAD2E1" font-weight="700">✓</tspan> 脱敏 JSONL 原始轨迹</text>
+  </g>
+  <rect x="916" y="492" width="262" height="52" rx="10" fill="#27202A" stroke="#FAD2E1" stroke-opacity="0.35"/>
+  <text x="1047" y="514" text-anchor="middle" fill="#FAD2E1" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="700">透明公开 · 绝不报喜不报忧</text>
+  <text x="1047" y="534" text-anchor="middle" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="12">如实记录无收益与负优化反例</text>
+
+  <!-- Footer -->
+  <rect x="76" y="598" width="1128" height="52" rx="14" fill="#1D1D28" stroke="#93C5FD" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="640" y="630" text-anchor="middle" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="16">✦ DSH 实测结果与教学 <tspan fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace">mini-harness</tspan> 消融结果严格分开标注，每条结论均有复现命令</text>
+</svg>

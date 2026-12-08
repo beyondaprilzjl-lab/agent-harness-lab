@@ -1,0 +1,7 @@
+{
+  "name": "@agent-harness-lab/experiments",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent Harness Lab 单变量模块实验运行器与评测汇总工具。"
+}

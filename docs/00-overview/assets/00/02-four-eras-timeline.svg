@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <marker id="arrowPink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FAD2E1"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#93C5FD"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="#111115"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+  <rect x="32" y="32" width="1216" height="656" rx="24" fill="#14141B" fill-opacity="0.9" stroke="#FAD2E1" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="76" y="84" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="600" letter-spacing="2">AGENT HARNESS LAB · FIG 02</text>
+  <text x="1204" y="84" text-anchor="end" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" opacity="0.85">00 / 1.2 演进历史</text>
+  <line x1="76" y1="104" x2="1204" y2="104" stroke="#FAD2E1" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="76" y="158" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="34" font-weight="700">从 Prompt 到 Harness Engineering：四代范式演进</text>
+  <text x="76" y="194" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="17">每一次基座模型能力跃迁，系统的主要瓶颈都会上移到外围工程边界</text>
+
+  <!-- 4 Cards (width 248 each, gap 45, start x=76) -->
+  <!-- Card 1: 2022-2023 -->
+  <rect x="76" y="232" width="250" height="340" rx="18" fill="#1A1A24" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="96" y="254" width="118" height="30" rx="15" fill="#2A2A38"/>
+  <text x="155" y="274" text-anchor="middle" fill="#D1D5DB" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="600">2022 – 2023</text>
+  <text x="96" y="324" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="20" font-weight="700">第一代</text>
+  <text x="96" y="352" fill="#D1D5DB" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="600">Prompt &amp; Chain</text>
+  <line x1="96" y1="372" x2="306" y2="372" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="96" y="402" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• ReAct / AutoGPT</text>
+  <text x="96" y="428" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• 早期链式编排框架</text>
+  <text x="96" y="454" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• 硬编码串联提示词</text>
+  <rect x="96" y="492" width="210" height="58" rx="10" fill="#242432"/>
+  <text x="110" y="516" fill="#9CA3AF" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="600">核心瓶颈</text>
+  <text x="110" y="538" fill="#D1D5DB" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">格式脆弱 · 一步错全盘崩</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="332" y1="402" x2="360" y2="402" stroke="#93C5FD" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <!-- Card 2: 2024 -->
+  <rect x="368" y="232" width="250" height="340" rx="18" fill="#1A1A24" stroke="#93C5FD" stroke-opacity="0.7" stroke-width="1.8"/>
+  <rect x="388" y="254" width="78" height="30" rx="15" fill="#93C5FD"/>
+  <text x="427" y="274" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">2024</text>
+  <text x="388" y="324" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="20" font-weight="700">第二代</text>
+  <text x="388" y="352" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="600">Workflow &amp; Context</text>
+  <line x1="388" y1="372" x2="598" y2="372" stroke="#93C5FD" stroke-opacity="0.2"/>
+  <text x="388" y="402" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• Tool Calling 趋于稳定</text>
+  <text x="388" y="428" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• 区分 Workflow vs Agent</text>
+  <text x="388" y="454" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• 上下文工程成为焦点</text>
+  <rect x="388" y="492" width="210" height="58" rx="10" fill="#1E2538"/>
+  <text x="402" y="516" fill="#93C5FD" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="600">核心瓶颈</text>
+  <text x="402" y="538" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">编排复杂 · 缺自主纠错</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="624" y1="402" x2="652" y2="402" stroke="#FAD2E1" stroke-width="2.5" marker-end="url(#arrowPink)"/>
+
+  <!-- Card 3: 2025 -->
+  <rect x="660" y="232" width="250" height="340" rx="18" fill="#1A1A24" stroke="#FAD2E1" stroke-opacity="0.7" stroke-width="1.8"/>
+  <rect x="680" y="254" width="78" height="30" rx="15" fill="#FAD2E1"/>
+  <text x="719" y="274" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">2025</text>
+  <text x="680" y="324" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="20" font-weight="700">第三代</text>
+  <text x="680" y="352" fill="#FAD2E1" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="15" font-weight="600">终端与长运行 Harness</text>
+  <line x1="680" y1="372" x2="890" y2="372" stroke="#FAD2E1" stroke-opacity="0.2"/>
+  <text x="680" y="402" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• Claude Code / Codex CLI</text>
+  <text x="680" y="428" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• MCP 协议普及标准化</text>
+  <text x="680" y="454" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14">• 跨会话持久化工件交接</text>
+  <rect x="680" y="492" width="210" height="58" rx="10" fill="#2A1F28"/>
+  <text x="694" y="516" fill="#FAD2E1" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="600">核心瓶颈</text>
+  <text x="694" y="538" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">长运行失忆 · 日志与假完成</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="916" y1="402" x2="944" y2="402" stroke="#FAD2E1" stroke-width="2.5" marker-end="url(#arrowPink)"/>
+
+  <!-- Card 4: 2026 (Featured) -->
+  <rect x="958" y="238" width="252" height="340" rx="18" fill="#FAD2E1" fill-opacity="0.16"/>
+  <rect x="952" y="232" width="252" height="340" rx="18" fill="#1E1E2A" stroke="#FAD2E1" stroke-width="2.4"/>
+  <rect x="972" y="254" width="124" height="30" rx="15" fill="#FAD2E1"/>
+  <text x="1034" y="274" text-anchor="middle" fill="#111115" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">2026 · NOW</text>
+  <text x="972" y="324" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="20" font-weight="700">第四代</text>
+  <text x="972" y="352" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">Harness Engineering</text>
+  <line x1="972" y1="372" x2="1184" y2="372" stroke="#FAD2E1" stroke-opacity="0.3"/>
+  <text x="972" y="400" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13">三大开源架构路线正式分化：</text>
+
+  <rect x="972" y="416" width="212" height="36" rx="10" fill="#272736" stroke="#FAD2E1" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1078" y="439" text-anchor="middle" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14" font-weight="600">Pi · 极简内核派</text>
+
+  <rect x="972" y="462" width="212" height="36" rx="10" fill="#272736" stroke="#93C5FD" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1078" y="485" text-anchor="middle" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14" font-weight="600">DSH · 万物皆插件派</text>
+
+  <rect x="972" y="508" width="212" height="36" rx="10" fill="#272736" stroke="#FAD2E1" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="1078" y="531" text-anchor="middle" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14" font-weight="600">Codex · 生产多端运行时</text>
+
+  <!-- Footer -->
+  <rect x="76" y="598" width="1128" height="52" rx="14" fill="#1D1D28" stroke="#93C5FD" stroke-opacity="0.28" stroke-width="1"/>
+  <text x="640" y="630" text-anchor="middle" fill="#E4E4EC" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="16">✦ 工程重心已从“替模型写死代码”全面转向 <tspan fill="#FAD2E1" font-weight="700">设计环境、约束边界与反馈闭环</tspan></text>
+</svg>

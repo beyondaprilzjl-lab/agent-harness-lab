@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="720" fill="#111115"/>
+  <rect width="1280" height="720" fill="url(#dots)"/>
+  <rect x="32" y="32" width="1216" height="656" rx="24" fill="#14141B" fill-opacity="0.9" stroke="#FAD2E1" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="76" y="84" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="15" font-weight="600" letter-spacing="2">AGENT HARNESS LAB · FIG 06</text>
+  <text x="1204" y="84" text-anchor="end" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" opacity="0.85">00 / 2.3 模块价值地图</text>
+  <line x1="76" y1="104" x2="1204" y2="104" stroke="#FAD2E1" stroke-opacity="0.2" stroke-width="1"/>
+
+  <!-- Title -->
+  <text x="76" y="154" fill="#F8F8FA" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="34" font-weight="700">10 大模块价值地图：v1 核心打样 × 二期全景索引</text>
+  <text x="76" y="186" fill="#B4B4C2" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="16">每个模块都对应一类具体失败模式，也都有盲目引入时的负优化代价</text>
+
+  <!-- Tier 1 Label -->
+  <rect x="76" y="212" width="332" height="32" rx="16" fill="#FAD2E1"/>
+  <text x="242" y="233" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14" font-weight="700">v1 核心深挖（3 个高信噪比打样模块）</text>
+
+  <!-- 3 Featured Module Cards (w=360, gap=24, x=76, 460, 844) -->
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif">
+    <!-- Card 2.1 -->
+    <rect x="82" y="264" width="360" height="176" rx="16" fill="#FAD2E1" fill-opacity="0.12"/>
+    <rect x="76" y="258" width="360" height="176" rx="16" fill="#1A1A24" stroke="#FAD2E1" stroke-width="2"/>
+    <text x="100" y="294" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">2.1 · DSH fs / shell / spill / mcp</text>
+    <text x="100" y="326" fill="#F8F8FA" font-size="21" font-weight="700">工具设计与反馈闭环</text>
+    <text x="100" y="362" fill="#E4E4EC" font-size="14"><tspan fill="#93C5FD" font-weight="700">解决：</tspan>工具误用 · 报错循环 · 日志爆窗</text>
+    <text x="100" y="392" fill="#B4B4C2" font-size="14"><tspan fill="#FAD2E1" font-weight="700">代价：</tspan>工具过多稀释注意力 · Schema 占窗</text>
+
+    <!-- Card 2.2 -->
+    <rect x="466" y="264" width="360" height="176" rx="16" fill="#93C5FD" fill-opacity="0.12"/>
+    <rect x="460" y="258" width="360" height="176" rx="16" fill="#1A1A24" stroke="#93C5FD" stroke-width="2"/>
+    <text x="484" y="294" fill="#93C5FD" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">2.2 · DSH context / compaction</text>
+    <text x="484" y="326" fill="#F8F8FA" font-size="21" font-weight="700">上下文工程（裁剪与压缩）</text>
+    <text x="484" y="362" fill="#E4E4EC" font-size="14"><tspan fill="#93C5FD" font-weight="700">解决：</tspan>长轨迹 Token 爆炸 · 早期约束遗忘</text>
+    <text x="484" y="392" fill="#B4B4C2" font-size="14"><tspan fill="#FAD2E1" font-weight="700">代价：</tspan>压缩丢关键细节 · 摘要拉高延迟</text>
+
+    <!-- Card 2.3 -->
+    <rect x="850" y="264" width="360" height="176" rx="16" fill="#FAD2E1" fill-opacity="0.12"/>
+    <rect x="844" y="258" width="360" height="176" rx="16" fill="#1A1A24" stroke="#FAD2E1" stroke-width="2"/>
+    <text x="868" y="294" fill="#FAD2E1" font-family="'SF Mono', 'Menlo', monospace" font-size="14" font-weight="700">2.3 · DSH core / guard / deliverables</text>
+    <text x="868" y="326" fill="#F8F8FA" font-size="21" font-weight="700">验证与修复闭环</text>
+    <text x="868" y="362" fill="#E4E4EC" font-size="14"><tspan fill="#93C5FD" font-weight="700">解决：</tspan>模型自信「假完成」· 修 A 坏 B</text>
+    <text x="868" y="392" fill="#B4B4C2" font-size="14"><tspan fill="#FAD2E1" font-weight="700">代价：</tspan>校验过严致无效重试 · Token 翻倍</text>
+  </g>
+
+  <!-- Tier 2 Label -->
+  <rect x="76" y="464" width="328" height="30" rx="15" fill="#93C5FD"/>
+  <text x="240" y="484" text-anchor="middle" fill="#111115" font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="14" font-weight="700">二期逐章展开（7 个专题精炼价值索引）</text>
+
+  <!-- 7 Chips (Row 1: 4 chips w=268 gap=18; Row 2: 3 chips w=364 gap=18) -->
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', sans-serif">
+    <!-- Row 1 -->
+    <rect x="76" y="510" width="268" height="58" rx="12" fill="#1D1D28" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="210" y="535" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">Agent Loop 与 Runtime</text>
+    <text x="210" y="556" text-anchor="middle" fill="#B4B4C2" font-size="12">第一篇内核 + 二期扩展</text>
+
+    <rect x="362" y="510" width="268" height="58" rx="12" fill="#1D1D28" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="496" y="535" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">计划与任务状态</text>
+    <text x="496" y="556" text-anchor="middle" fill="#B4B4C2" font-size="12">防偏航 · 反例：简单任务白耗步数</text>
+
+    <rect x="648" y="510" width="268" height="58" rx="12" fill="#1D1D28" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="782" y="535" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">Skills 与可复用指令</text>
+    <text x="782" y="556" text-anchor="middle" fill="#B4B4C2" font-size="12">按需加载 · 反例：过时规则污染</text>
+
+    <rect x="934" y="510" width="270" height="58" rx="12" fill="#1D1D28" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="1069" y="535" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">会话、记忆与恢复</text>
+    <text x="1069" y="556" text-anchor="middle" fill="#B4B4C2" font-size="12">案例篇 + 二期 · 反例：错误记忆传播</text>
+
+    <!-- Row 2 -->
+    <rect x="76" y="584" width="364" height="58" rx="12" fill="#1D1D28" stroke="#FAD2E1" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="258" y="609" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">权限、沙箱与人工介入</text>
+    <text x="258" y="630" text-anchor="middle" fill="#B4B4C2" font-size="12">案例篇 + 二期 · 防止越界删改 vs 审批打断摩擦</text>
+
+    <rect x="458" y="584" width="364" height="58" rx="12" fill="#1D1D28" stroke="#FAD2E1" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="640" y="609" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">子 Agent 与并行协作</text>
+    <text x="640" y="630" text-anchor="middle" fill="#B4B4C2" font-size="12">大规模并行探索 vs 汇总丢细节与总消耗激增</text>
+
+    <rect x="840" y="584" width="364" height="58" rx="12" fill="#1D1D28" stroke="#FAD2E1" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="1022" y="609" text-anchor="middle" fill="#F8F8FA" font-size="15" font-weight="600">轨迹与评测体系</text>
+    <text x="1022" y="630" text-anchor="middle" fill="#B4B4C2" font-size="12">贯穿全书 · 归因定位 vs 评测失真与小样本噪声</text>
+  </g>
+</svg>

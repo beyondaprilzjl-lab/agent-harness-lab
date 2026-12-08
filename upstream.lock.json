@@ -1,0 +1,150 @@
+{
+  "lockedAt": "2026-11-27",
+  "policy": "上游大型源码不拷贝进本仓库，仅通过固定 tag 与 commit SHA 引用或由本地脚本拉取至 .upstream/（已加入 .gitignore），并严格遵守各自开源许可证。",
+  "upstreams": {
+    "pi": {
+      "name": "Pi (pi-agent)",
+      "repo": "https://github.com/earendil-works/pi",
+      "gitUrl": "https://github.com/earendil-works/pi.git",
+      "tag": "v1.6.1",
+      "commit": "ef4a1cfcca62b77ad3558337ff3e1c7f6beeadfe",
+      "publishedAt": "2026-11-25T13:41:35Z",
+      "releaseChannel": "stable",
+      "license": "MIT",
+      "language": "TypeScript",
+      "runtimeRequirement": "Node.js >= 22.19.0",
+      "tutorialRole": "基础篇（1.1–1.5）：最小闭环、核心工具与核心/扩展边界",
+      "scope": {
+        "core": [
+          "packages/ai",
+          "packages/agent",
+          "packages/coding-agent"
+        ],
+        "reference": [
+          "packages/schema",
+          "packages/mcp"
+        ],
+        "excluded": [
+          "packages/tui",
+          "packages/durable",
+          "packages/chord",
+          "packages/codemode",
+          "packages/telemetry",
+          "packages/evals",
+          "packages/env",
+          "apps/*"
+        ]
+      }
+    },
+    "dsh": {
+      "name": "DeepSeek Harness (DSH)",
+      "repo": "https://github.com/deepseek-ai/deepseek-harness",
+      "gitUrl": "https://github.com/deepseek-ai/deepseek-harness.git",
+      "tag": "dsh-v0.2.2-rc.5",
+      "commit": "9c2670d3bce5275e0d1610272958121af87787bb",
+      "publishedAt": "2026-11-18T12:51:39Z",
+      "releaseChannel": "prerelease-rc",
+      "license": "MIT",
+      "language": "TypeScript",
+      "runtimeRequirement": "Node.js >= 24.9.0, pnpm 11.x",
+      "tutorialRole": "模块篇（2.0–2.4）：Cordis 插件架构与核心模块机制拆解",
+      "scope": {
+        "core": [
+          "packages/core",
+          "packages/preset",
+          "packages/llm",
+          "packages/fs",
+          "packages/shell",
+          "packages/spill",
+          "packages/mcp",
+          "packages/context",
+          "packages/compaction",
+          "packages/guard",
+          "packages/deliverables"
+        ],
+        "reference": [
+          "vendor/*",
+          "packages/test-support",
+          "packages/plan",
+          "packages/todo",
+          "packages/skill",
+          "packages/session",
+          "packages/session-query",
+          "packages/sandbox",
+          "packages/interaction",
+          "packages/subagent",
+          "packages/team",
+          "packages/jobs"
+        ],
+        "excluded": [
+          "packages/host",
+          "packages/client",
+          "packages/browser-use",
+          "packages/computer-use",
+          "packages/document",
+          "packages/experimental",
+          "apps/*",
+          "website"
+        ]
+      }
+    },
+    "codex": {
+      "name": "OpenAI Codex (Open-Source Harness)",
+      "repo": "https://github.com/openai/codex",
+      "gitUrl": "https://github.com/openai/codex.git",
+      "tag": "rust-v0.172.0",
+      "tagObjectSha": "fc3036dba44468096953f0e832f3fecd3adc0228",
+      "commit": "3d86e43b075adeba2193ec5c22ac92f55afd82e6",
+      "publishedAt": "2026-11-24T00:03:55Z",
+      "releaseChannel": "stable",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "runtimeRequirement": "仅源码阅读与 CLI/App Server 轨迹采集；无需读者本地编写 Rust",
+      "tutorialRole": "案例篇（3.0–3.3）：多端 App Server 协议、端到端修复、沙箱审批与中断恢复",
+      "scope": {
+        "core": [
+          "codex-rs/core",
+          "codex-rs/core-api",
+          "codex-rs/protocol",
+          "codex-rs/app-server",
+          "codex-rs/app-server-protocol",
+          "codex-rs/app-server-transport",
+          "codex-rs/cli",
+          "codex-rs/tools",
+          "codex-rs/apply-patch",
+          "codex-rs/shell-command",
+          "codex-rs/context-fragments",
+          "codex-rs/prompts",
+          "codex-rs/hooks",
+          "codex-rs/sandboxing",
+          "codex-rs/execpolicy",
+          "codex-rs/config",
+          "codex-rs/user-input",
+          "codex-rs/rollout",
+          "codex-rs/state",
+          "codex-rs/thread-store",
+          "codex-rs/message-history"
+        ],
+        "reference": [
+          "codex-rs/linux-sandbox",
+          "codex-rs/bwrap",
+          "codex-rs/windows-sandbox-rs",
+          "codex-rs/rollout-trace",
+          "codex-rs/model-provider"
+        ],
+        "excluded": [
+          "codex-rs/tui",
+          "codex-rs/voice-host",
+          "codex-rs/realtime-webrtc",
+          "codex-rs/cloud-*",
+          "codex-rs/chatgpt",
+          "codex-rs/connectors",
+          "codex-rs/code-mode*",
+          "codex-rs/guardian-context",
+          "codex-rs/otel*",
+          "codex-rs/v8-poc"
+        ]
+      }
+    }
+  }
+}
